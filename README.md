@@ -18,3 +18,19 @@ LGPL 제6조에 따라 개인용으로 앱을 수정하고 그 수정 사항을 
 ## Previous releases
 
 [Winky Player 1.0 (1)](https://github.com/morethanapps/WinkyPlayer-OpenSource/releases/tag/1.0-1)
+
+## Winky Player and Trakt
+
+Winky Player uses Trakt but is not endorsed or certified by Trakt.
+
+Winky Player plays videos from local storage and network servers on iPhone, iPad and Mac. Film & Series Info is off by default. When you enable it in Settings → General → Labs, the app searches Trakt for movie and TV titles inferred from your file names. It caches details, posters and cast information on your device. This feature does not require a Trakt account or send playback history to Trakt.
+
+[Privacy policy](PRIVACY.md)
+
+## Winky Player와 Trakt
+
+Winky Player는 Trakt를 사용하며, Trakt의 보증이나 인증을 받은 앱이 아닙니다.
+
+Winky Player는 iPhone, iPad, Mac에서 기기나 네트워크 서버에 저장한 영상을 재생합니다. 기본으로 꺼져 있는 ‘영화 및 TV 프로그램’을 설정 → 일반 → 실험실에서 켜면 파일명에서 추정한 제목으로 Trakt를 검색합니다. 작품 정보, 포스터, 출연진 정보는 기기에 캐시됩니다. 이 기능에는 Trakt 계정이 필요 없으며 재생 기록은 Trakt로 전송되지 않습니다.
+
+[개인정보처리방침](PRIVACY.md)
