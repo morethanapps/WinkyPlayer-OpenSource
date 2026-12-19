@@ -26,7 +26,7 @@ Speech recognition, speaker separation, on-screen text recognition and translati
 
 ### Optional metadata and artwork
 
-Both lookups are off by default. Film & Series Info sends a title inferred from the file name to Trakt and requests metadata and images. The title may include private text from the name. Other matches catalog numbers locally. Index files are downloaded from project-8cf87.vercel.app, hosted on Vercel. Turn off the relevant option in Labs to stop new lookups. Clearing the artwork cache removes cached images on this device.
+This lookup is off by default. Film & Series Info sends a title inferred from the file name to Trakt and requests metadata and images. The title may include private text from the name. Turn it off in Labs to stop new lookups. Clearing the artwork cache removes cached images on this device.
 
 ### Service providers
 
@@ -66,7 +66,7 @@ Winky Player 계정 없이 기기의 영상을 재생할 수 있습니다. MORET
 
 ### 선택적 메타데이터 및 이미지 조회
 
-두 조회 기능은 기본으로 꺼져 있습니다. ‘영화 및 TV 프로그램’ 기능을 켜면 파일명에서 추정한 제목을 Trakt로 보내 정보와 이미지를 요청합니다. 추정한 제목에 파일명의 사적인 문구가 포함될 수 있습니다. 기타 기능은 기기에서 카탈로그 번호를 대조합니다. 색인 파일은 Vercel에서 호스팅하는 project-8cf87.vercel.app에서 내려받습니다. 실험실에서 해당 기능을 끄면 새 조회를 중지합니다. 이미지 캐시를 삭제하면 이 기기에 저장된 이미지가 지워집니다.
+이 조회 기능은 기본으로 꺼져 있습니다. ‘영화 및 TV 프로그램’ 기능을 켜면 파일명에서 추정한 제목을 Trakt로 보내 정보와 이미지를 요청합니다. 추정한 제목에 파일명의 사적인 문구가 포함될 수 있습니다. 실험실에서 이 기능을 끄면 새 조회를 중지합니다. 이미지 캐시를 삭제하면 이 기기에 저장된 이미지가 지워집니다.
 
 ### 외부 서비스
 
